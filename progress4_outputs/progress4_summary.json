@@ -1,0 +1,22 @@
+{
+  "dataset": {
+    "total_ulasan": 2937,
+    "positif": 1895,
+    "negatif": 1042,
+    "positif_pct": 64.5,
+    "negatif_pct": 35.5,
+    "missing_values": 0,
+    "duplicate_rows": 0
+  },
+  "best_model": {
+    "name": "SVM (Linear)",
+    "accuracy": 0.8367,
+    "f1": 0.8772
+  },
+  "files": {
+    "metrics": "metrics_summary.csv",
+    "confusion_matrix": "confusion_matrix_values.csv",
+    "svm_features": "top_svm_features.csv",
+    "word_frequency": "top_word_frequency.csv"
+  }
+}

@@ -1,0 +1,41 @@
+sentiment,rank,word,count,interpretation
+positif,1,shopee,1550,
+positif,2,belanja,895,Pengalaman transaksi
+positif,3,aplikasi,531,
+positif,4,barang,527,
+positif,5,bagus,393,Kepuasan umum
+positif,6,ongkir,369,
+positif,7,gratis,307,
+positif,8,banget,286,
+positif,9,suka,277,Preferensi positif
+positif,10,mudah,262,Kemudahan aplikasi
+positif,11,bantu,254,
+positif,12,baik,244,
+positif,13,kirim,241,
+positif,14,kasih,202,
+positif,15,jual,196,
+positif,16,online,196,
+positif,17,murah,195,
+positif,18,harga,174,
+positif,19,puas,171,
+positif,20,cepat,170,
+negatif,1,shopee,677,
+negatif,2,ongkir,244,Keluhan biaya kirim
+negatif,3,kirim,230,
+negatif,4,aplikasi,216,
+negatif,5,barang,208,
+negatif,6,guna,198,
+negatif,7,makin,189,
+negatif,8,kenapa,185,Ekspresi frustrasi
+negatif,9,gratis,175,
+negatif,10,sekarang,175,
+negatif,11,akun,159,
+negatif,12,kecewa,156,Ekspresi kekecewaan
+negatif,13,belanja,156,
+negatif,14,banget,151,
+negatif,15,bayar,135,
+negatif,16,apa,127,
+negatif,17,jual,125,
+negatif,18,voucher,124,
+negatif,19,kalo,119,
+negatif,20,baik,110,
